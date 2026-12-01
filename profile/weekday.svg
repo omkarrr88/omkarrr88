@@ -23,9 +23,9 @@
   <animate attributeName="y" from="165.0" to="104.70703125" dur="0.7s" begin="0.00s" fill="freeze"/>
 </rect>
 <text x="46.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#565f89" text-anchor="middle">M</text>
-<rect class="bar" style="animation-delay: 80ms" x="75.0" y="109.423828125" width="38" height="55.576171875" rx="3" fill="#7aa2f7">
-  <animate attributeName="height" from="0" to="55.576171875" dur="0.7s" begin="0.08s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="109.423828125" dur="0.7s" begin="0.08s" fill="freeze"/>
+<rect class="bar" style="animation-delay: 80ms" x="75.0" y="112.294921875" width="38" height="52.705078125" rx="3" fill="#7aa2f7">
+  <animate attributeName="height" from="0" to="52.705078125" dur="0.7s" begin="0.08s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="112.294921875" dur="0.7s" begin="0.08s" fill="freeze"/>
 </rect>
 <text x="94.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#565f89" text-anchor="middle">T</text>
 <rect class="bar" style="animation-delay: 160ms" x="123.0" y="82.353515625" width="38" height="82.646484375" rx="3" fill="#7aa2f7">
