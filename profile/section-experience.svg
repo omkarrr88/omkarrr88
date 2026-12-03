@@ -1,0 +1,27 @@
+<svg width="920" height="56" viewBox="0 0 920 56" xmlns="http://www.w3.org/2000/svg">
+<style>
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+g {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+</style>
+<g>
+<rect x="8" y="12.0" width="32" height="32" rx="16.0" fill="#7dcfff" opacity="0.15"/>
+<g transform="translate(12.0,16.0)"><path d="M9 3h6a2 2 0 0 1 2 2v1h3a2 2 0 0 1 2 2v4.5H2V8a2 2 0 0 1 2-2h3V5a2 2 0 0 1 2-2zm0 2v1h6V5zM2 14h8v1.5h4V14h8v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" fill="#7dcfff" fill-rule="evenodd"/></g>
+<text x="56" y="35.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="20" font-weight="700" fill="#c0caf5">Experience</text>
+<defs>
+<linearGradient id="rule-gradient-experience" x1="0%" y1="0%" x2="100%" y2="0%">
+<stop offset="0%" style="stop-color:#7dcfff;stop-opacity:1" />
+<stop offset="100%" style="stop-color:#7dcfff;stop-opacity:0" />
+</linearGradient>
+</defs>
+<rect x="185.60000000000002" y="27.5" width="714.4" height="1" fill="url(#rule-gradient-experience)"/>
+<rect x="185.60000000000002" y="27.0" width="60" height="2" rx="1" fill="#7dcfff" opacity="0.45">
+  <animate attributeName="x" from="185.60000000000002" to="840.0" dur="4.5s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.75;1" dur="4.5s" repeatCount="indefinite"/>
+</rect>
+</g>
+</svg>

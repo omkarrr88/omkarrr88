@@ -1,109 +1,50 @@
-<svg width="920" height="160" viewBox="0 0 920 160" xmlns="http://www.w3.org/2000/svg">
-<style>@keyframes fadeInUp {
-  from {
-    transform: translateY(6px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-@keyframes blink {
-  0%, 49% { opacity: 1; }
-  50%, 100% { opacity: 0; }
-}
-
-@keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.6; }
-}
-
-@keyframes type-0 {
-  0% { opacity: 0; }
-  0% { opacity: 0; }
-  8% { opacity: 1; }
-  13% { opacity: 1; }
-  20% { opacity: 0; }
-  100% { opacity: 0; }
-}
-
-@keyframes type-1 {
-  0% { opacity: 0; }
-  20% { opacity: 0; }
-  28% { opacity: 1; }
-  33% { opacity: 1; }
-  40% { opacity: 0; }
-  100% { opacity: 0; }
-}
-
-@keyframes type-2 {
-  0% { opacity: 0; }
-  40% { opacity: 0; }
-  48% { opacity: 1; }
-  53% { opacity: 1; }
-  60% { opacity: 0; }
-  100% { opacity: 0; }
-}
-
-@keyframes type-3 {
-  0% { opacity: 0; }
-  60% { opacity: 0; }
-  68% { opacity: 1; }
-  73% { opacity: 1; }
-  80% { opacity: 0; }
-  100% { opacity: 0; }
-}
-
-@keyframes type-4 {
-  0% { opacity: 0; }
-  80% { opacity: 0; }
-  88% { opacity: 1; }
-  93% { opacity: 1; }
-  100% { opacity: 0; }
-  100% { opacity: 0; }
-}
-
-.cursor { animation: blink 1s infinite; }
-.pulse-dot { animation: pulse 2s infinite; }
-.phrase-0 { animation: type-0 15s linear infinite; }
-.phrase-1 { animation: type-1 15s linear infinite; }
-.phrase-2 { animation: type-2 15s linear infinite; }
-.phrase-3 { animation: type-3 15s linear infinite; }
-.phrase-4 { animation: type-4 15s linear infinite; }</style>
+<svg width="920" height="210" viewBox="0 0 920 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Omkar Kadam — Full-stack and ML engineer">
+<style>@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+@keyframes ring { 0% { opacity: 0.7; } 70%, 100% { opacity: 0; } }
+.blink { animation: blink 1s step-end infinite; }
+.pulse { animation: pulse 2s ease-in-out infinite; }
+.ring { animation: ring 2s ease-out infinite; }
+@keyframes ph0 { 0% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(29, end); } 5.169% { clip-path: inset(0 0 0 0); } 10.677% { clip-path: inset(0 0 0 0); animation-timing-function: steps(29, end); } 13.027% { clip-path: inset(0 100% 0 0); } 100% { clip-path: inset(0 100% 0 0); } }
+.ph0 { animation: ph0 30.86s linear infinite; }
+@keyframes ph1 { 0% { clip-path: inset(0 100% 0 0); } 14.161% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(45, end); } 22.181% { clip-path: inset(0 0 0 0); } 27.690% { clip-path: inset(0 0 0 0); animation-timing-function: steps(45, end); } 31.335% { clip-path: inset(0 100% 0 0); } 100% { clip-path: inset(0 100% 0 0); } }
+.ph1 { animation: ph1 30.86s linear infinite; }
+@keyframes ph2 { 0% { clip-path: inset(0 100% 0 0); } 32.469% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(35, end); } 38.707% { clip-path: inset(0 0 0 0); } 44.216% { clip-path: inset(0 0 0 0); animation-timing-function: steps(35, end); } 47.051% { clip-path: inset(0 100% 0 0); } 100% { clip-path: inset(0 100% 0 0); } }
+.ph2 { animation: ph2 30.86s linear infinite; }
+@keyframes ph3 { 0% { clip-path: inset(0 100% 0 0); } 48.185% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(43, end); } 55.849% { clip-path: inset(0 0 0 0); } 61.358% { clip-path: inset(0 0 0 0); animation-timing-function: steps(43, end); } 64.841% { clip-path: inset(0 100% 0 0); } 100% { clip-path: inset(0 100% 0 0); } }
+.ph3 { animation: ph3 30.86s linear infinite; }
+@keyframes ph4 { 0% { clip-path: inset(0 100% 0 0); } 65.975% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(37, end); } 72.570% { clip-path: inset(0 0 0 0); } 78.078% { clip-path: inset(0 0 0 0); animation-timing-function: steps(37, end); } 81.076% { clip-path: inset(0 100% 0 0); } 100% { clip-path: inset(0 100% 0 0); } }
+.ph4 { animation: ph4 30.86s linear infinite; }
+@keyframes ph5 { 0% { clip-path: inset(0 100% 0 0); } 82.210% { clip-path: inset(0 100% 0 0); animation-timing-function: steps(43, end); } 89.874% { clip-path: inset(0 0 0 0); } 95.382% { clip-path: inset(0 0 0 0); animation-timing-function: steps(43, end); } 98.866% { clip-path: inset(0 100% 0 0); } 100% { clip-path: inset(0 100% 0 0); } }
+.ph5 { animation: ph5 30.86s linear infinite; }
+@keyframes cur { 0.000% { transform: translateX(331.5px); animation-timing-function: steps(29, end); } 5.169% { transform: translateX(594.5px); } 10.677% { transform: translateX(594.5px); animation-timing-function: steps(29, end); } 13.027% { transform: translateX(331.5px); animation-timing-function: step-end; } 14.161% { transform: translateX(259.5px); animation-timing-function: steps(45, end); } 22.181% { transform: translateX(666.5px); } 27.690% { transform: translateX(666.5px); animation-timing-function: steps(45, end); } 31.335% { transform: translateX(259.5px); animation-timing-function: step-end; } 32.469% { transform: translateX(304.5px); animation-timing-function: steps(35, end); } 38.707% { transform: translateX(621.5px); } 44.216% { transform: translateX(621.5px); animation-timing-function: steps(35, end); } 47.051% { transform: translateX(304.5px); animation-timing-function: step-end; } 48.185% { transform: translateX(268.5px); animation-timing-function: steps(43, end); } 55.849% { transform: translateX(657.5px); } 61.358% { transform: translateX(657.5px); animation-timing-function: steps(43, end); } 64.841% { transform: translateX(268.5px); animation-timing-function: step-end; } 65.975% { transform: translateX(295.5px); animation-timing-function: steps(37, end); } 72.570% { transform: translateX(630.5px); } 78.078% { transform: translateX(630.5px); animation-timing-function: steps(37, end); } 81.076% { transform: translateX(295.5px); animation-timing-function: step-end; } 82.210% { transform: translateX(268.5px); animation-timing-function: steps(43, end); } 89.874% { transform: translateX(657.5px); } 95.382% { transform: translateX(657.5px); animation-timing-function: steps(43, end); } 98.866% { transform: translateX(268.5px); animation-timing-function: step-end; } 100% { transform: translateX(268.5px); } }
+.cur { animation: cur 30.86s linear infinite; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
 <defs>
-<linearGradient id="nameGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-  <stop offset="0%" style="stop-color:#7aa2f7;stop-opacity:0.6" />
-  <stop offset="100%" style="stop-color:#bb9af7;stop-opacity:0.6" />
+<linearGradient id="nameFill" gradientUnits="userSpaceOnUse" spreadMethod="reflect" x1="308" y1="0" x2="612" y2="0">
+<stop offset="0" stop-color="#7aa2f7"/><stop offset="0.5" stop-color="#7dcfff"/><stop offset="1" stop-color="#bb9af7"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-152 0; 152 0; -152 0" dur="9s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#7aa2f7" stop-opacity="0"/><stop offset="0.5" stop-color="#bb9af7" stop-opacity="0.9"/><stop offset="1" stop-color="#7dcfff" stop-opacity="0"/>
 </linearGradient>
 </defs>
-<text x="18" y="48" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="20" font-weight="400" fill="#2f334d" opacity="0.6">&lt;/&gt;</text>
-<text x="872" y="48" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="20" font-weight="400" fill="#2f334d" opacity="0.6">{}</text>
-<text x="460" y="50" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="32" font-weight="700" fill="#7aa2f7">Omkar Kadam</text>
-<rect x="320" y="58" width="280" height="3" fill="url(#nameGradient)" rx="1.5"/>
-<g class="phrase-0" style="opacity: 1;">
-<text x="460" y="105" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="13" font-weight="400" fill="#7dcfff">Full Stack Engineer @ Riamona</text>
-<rect x="579" y="92" width="2.5" height="17" fill="#7aa2f7" class="cursor"/>
-</g>
-<g class="phrase-1" style="opacity: 0;">
-<text x="460" y="105" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="13" font-weight="400" fill="#7dcfff">7th of 31,000+ - Meta PyTorch Hackathon</text>
-<rect x="618" y="92" width="2.5" height="17" fill="#7aa2f7" class="cursor"/>
-</g>
-<g class="phrase-2" style="opacity: 0;">
-<text x="460" y="105" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="13" font-weight="400" fill="#7dcfff">React | Node | Python | PostgreSQL</text>
-<rect x="599" y="92" width="2.5" height="17" fill="#7aa2f7" class="cursor"/>
-</g>
-<g class="phrase-3" style="opacity: 0;">
-<text x="460" y="105" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="13" font-weight="400" fill="#7dcfff">ML Enthusiast &amp; Automation Builder</text>
-<rect x="599" y="92" width="2.5" height="17" fill="#7aa2f7" class="cursor"/>
-</g>
-<g class="phrase-4" style="opacity: 0;">
-<text x="460" y="105" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="13" font-weight="400" fill="#7dcfff">IT Engineer - Mumbai University &apos;26</text>
-<rect x="602" y="92" width="2.5" height="17" fill="#7aa2f7" class="cursor"/>
-</g>
-<circle cx="328" cy="136" r="3.5" fill="#9ece6a" class="pulse-dot"/>
-<text x="338" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" font-weight="500" fill="#c0caf5">Available for work</text>
-<line x1="450" y1="128" x2="450" y2="140" stroke="#2f334d" stroke-width="1"/>
-<text x="462" y="140" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" font-weight="400" fill="#c0caf5">📍 Navi Mumbai, India</text>
+<text x="20" y="44" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="20" fill="#2f334d">&lt;/&gt;</text>
+<text x="874" y="44" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="20" fill="#2f334d">{ }</text>
+<text x="460" y="34" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="12" letter-spacing="3" fill="#565f89">HI, I&apos;M</text>
+<text x="460" y="82" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="44" font-weight="800" fill="url(#nameFill)">Omkar Kadam</text>
+<rect x="290" y="96" width="340" height="2" rx="1" fill="url(#rule)"/>
+<text class="ph0" x="460" y="136" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="15" fill="#7dcfff">Full Stack Engineer @ Riamona</text>
+<text class="ph1" style="clip-path: inset(0 100% 0 0);" x="460" y="136" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="15" fill="#7dcfff">7th of 31,000+ teams · Meta PyTorch Hackathon</text>
+<text class="ph2" style="clip-path: inset(0 100% 0 0);" x="460" y="136" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="15" fill="#7dcfff">4 top-10 hackathon finishes in 2026</text>
+<text class="ph3" style="clip-path: inset(0 100% 0 0);" x="460" y="136" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="15" fill="#7dcfff">Co-author · Springer Nature paper, accepted</text>
+<text class="ph4" style="clip-path: inset(0 100% 0 0);" x="460" y="136" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="15" fill="#7dcfff">Multi-tenant SaaS, shipped end to end</text>
+<text class="ph5" style="clip-path: inset(0 100% 0 0);" x="460" y="136" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="15" fill="#7dcfff">TypeScript · Python · React · NestJS · LLMs</text>
+<g class="blink"><rect class="cur" x="0" y="121" width="2.5" height="19" fill="#7aa2f7" style="transform: translateX(594.5px);"/></g>
+<circle class="pulse" cx="238.2" cy="181.5" r="4" fill="#9ece6a"/>
+<circle class="ring" cx="238.2" cy="181.5" r="7.5" fill="none" stroke="#9ece6a" stroke-width="1"/>
+<text x="250.2" y="186" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="600" fill="#c0caf5">Open to full-time, freelance &amp; contract work</text>
+<line x1="533.2" y1="174" x2="533.2" y2="188" stroke="#2f334d" stroke-width="1"/>
+<g transform="translate(547.2,173) scale(0.6)"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" fill="#f7768e"/></g>
+<text x="565.2" y="186" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="12.5" fill="#c0caf5">Navi Mumbai, India</text>
 </svg>

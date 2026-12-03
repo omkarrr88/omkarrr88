@@ -9,17 +9,17 @@ g {
 }
 </style>
 <g>
-<rect x="8" y="12.0" width="32" height="32" rx="16.0" fill="#b15c00" opacity="0.15"/>
-<g transform="translate(12.0,16.0)"><path d="M12 1l3.6 7.26h8.04l-6.52 4.74 2.52 7.94L12 16.5l-6.64 4.44 2.52-7.94-6.52-4.74h8.04L12 1z" fill="#b15c00"/></g>
+<rect x="8" y="12.0" width="32" height="32" rx="16.0" fill="#c64343" opacity="0.15"/>
+<g transform="translate(12.0,16.0)"><path d="M12 2 2 7l10 5 10-5zM3.8 11.1 2 12l10 5 10-5-1.8-.9L12 15.2zm0 5L2 17l10 5 10-5-1.8-.9L12 20.2z" fill="#c64343"/></g>
 <text x="56" y="35.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="20" font-weight="700" fill="#24292f">Featured Projects</text>
 <defs>
 <linearGradient id="rule-gradient-projects" x1="0%" y1="0%" x2="100%" y2="0%">
-<stop offset="0%" style="stop-color:#b15c00;stop-opacity:1" />
-<stop offset="100%" style="stop-color:#b15c00;stop-opacity:0" />
+<stop offset="0%" style="stop-color:#c64343;stop-opacity:1" />
+<stop offset="100%" style="stop-color:#c64343;stop-opacity:0" />
 </linearGradient>
 </defs>
 <rect x="252.40000000000003" y="27.5" width="647.5999999999999" height="1" fill="url(#rule-gradient-projects)"/>
-<rect x="252.40000000000003" y="27.0" width="60" height="2" rx="1" fill="#b15c00" opacity="0.45">
+<rect x="252.40000000000003" y="27.0" width="60" height="2" rx="1" fill="#c64343" opacity="0.45">
   <animate attributeName="x" from="252.40000000000003" to="840.0" dur="4.5s" repeatCount="indefinite"/>
   <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.75;1" dur="4.5s" repeatCount="indefinite"/>
 </rect>

@@ -31,6 +31,7 @@ import gen_streak
 import gen_weekday
 import gen_activity
 import gen_achievements
+import gen_experience
 import gen_connect
 import gen_projects
 import gen_tech
@@ -76,6 +77,7 @@ def render_all(data: Dict[str, Any], out_dir: str = "profile", theme: str = "dar
         ("activity", gen_activity, lambda data, path: gen_activity.render(data, path), f"{out_dir}/activity.svg"),
         ("snake", gen_snake, lambda data, path: gen_snake.render(data, path), f"{out_dir}/snake.svg"),
         ("achievements", gen_achievements, lambda data, path: gen_achievements.render(data, path), f"{out_dir}/achievements.svg"),
+        ("experience", gen_experience, lambda data, path: gen_experience.render(data, path), f"{out_dir}/experience.svg"),
     ]
 
     # Render single-file cards
@@ -108,14 +110,7 @@ def render_all(data: Dict[str, Any], out_dir: str = "profile", theme: str = "dar
     # Multi-file cards: projects
     try:
         gen_projects.render_all(data, out_dir)
-        project_files = [
-            f"{out_dir}/project-chakravyuh.svg",
-            f"{out_dir}/project-v2v.svg",
-            f"{out_dir}/project-face-attendance.svg",
-            f"{out_dir}/project-movie-recommender.svg",
-            f"{out_dir}/project-fitness-tracker.svg",
-            f"{out_dir}/project-smart-puc.svg",
-        ]
+        project_files = [f"{out_dir}/project-{p.key}.svg" for p in gen_projects.PROJECTS]
         results.append(("projects", True, f"{len(project_files)} files"))
         print(f"✓ {'projects':20} → {len(project_files)} project files")
     except Exception as e:
@@ -134,14 +129,7 @@ def render_all(data: Dict[str, Any], out_dir: str = "profile", theme: str = "dar
     # Multi-file cards: section banners
     try:
         gen_sections.render_all(data, out_dir)
-        section_files = [
-            f"{out_dir}/section-about.svg",
-            f"{out_dir}/section-connect.svg",
-            f"{out_dir}/section-tech.svg",
-            f"{out_dir}/section-projects.svg",
-            f"{out_dir}/section-stats.svg",
-            f"{out_dir}/section-snake.svg",
-        ]
+        section_files = [f"{out_dir}/section-{key}.svg" for key in gen_sections.SECTION_TITLES]
         results.append(("sections", True, f"{len(section_files)} files"))
         print(f"✓ {'sections':20} → {len(section_files)} section banner files")
     except Exception as e:

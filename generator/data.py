@@ -513,16 +513,17 @@ def _get_project_stars(repo_path: str) -> Optional[int]:
 
 def _get_all_project_stars() -> Dict[str, Optional[int]]:
     """
-    Fetch star counts for all 6 projects.
+    Fetch star counts for every featured project.
     Returns dict mapping project key to star count (None if fetch failed).
     """
+    # Keys match gen_projects.PROJECTS; team projects point at the upstream repo
     project_repos = {
         "chakravyuh": "UjjwalPardeshi/Chakravyuh",
-        "smart-puc": "omkarrr88/Smart_PUC",
-        "v2v": "omkarrr88/V2V",
-        "movie-recommender": "omkarrr88/movie-recommendation-system",
         "vayunetra": "omkarrr88/VayuNetra",
-        "fitness-tracker": "omkarrr88/Fitness-Tracker",
+        "chhatri": "UjjwalPardeshi/Chhatri",
+        "fitmon": "omkarrr88/Fitmon",
+        "run-debugger": "omkarrr88/PyTorch-Training-Run-Debugger",
+        "v2v": "omkarrr88/V2V",
     }
 
     stars = {}
@@ -583,11 +584,11 @@ def load(mock: bool = False) -> Dict[str, Any]:
             ],
             "project_stars": {
                 "chakravyuh": 12,
-                "smart-puc": 8,
-                "v2v": 5,
-                "movie-recommender": 3,
-                "vayunetra": 2,
-                "fitness-tracker": 4,
+                "vayunetra": 8,
+                "chhatri": 5,
+                "fitmon": 3,
+                "run-debugger": 2,
+                "v2v": 4,
             },
         }
 

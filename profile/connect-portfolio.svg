@@ -17,6 +17,6 @@ g {
 }
 </style>
 <rect x="0.5" y="0.5" width="133" height="41" rx="21" fill="#16161e" stroke="#2f334d" stroke-width="1"/>
-<g transform="translate(16,11.0) scale(0.833)"><path d="M12 1.608 12 20.784H0Z" fill="#7aa2f7"/></g>
+<g transform="translate(16,11.0) scale(0.833)"><path d="m12 1.608 12 20.784H0Z" fill="#7aa2f7"/></g>
 <text x="42" y="23.5" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="14" font-weight="600" fill="#c0caf5">Portfolio</text>
 </svg>

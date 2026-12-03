@@ -34,20 +34,23 @@ def render(data: dict, out_path: str) -> None:
 
 def generate_terminal(out_path: str) -> None:
     # (kind, text) — kind: cmd | out | blank
+    # Facts mirror the resume and omkar-kadam.vercel.app; keep them in step.
     lines = [
         ("cmd", "whoami"),
-        ("out", "omkar-kadam — Full Stack Engineer @ Riamona Luxury & Fashion Brands"),
+        ("out", "omkar-kadam · full-stack & ML engineer · Navi Mumbai, India"),
         ("blank", ""),
-        ("cmd", "ls achievements/"),
-        ("out", "meta-pytorch-hackathon/   → 7th of 31,000+ teams (Chakravyuh)"),
-        ("out", "springer-nature/          → V2V collision-risk paper, in review"),
-        ("out", "avishkar-2025/            → research finals, Mumbai University"),
+        ("cmd", "cat ~/now.txt"),
+        ("out", "Full Stack Engineer @ Riamona Luxury & Fashion Brands (Jan 2026 – present)"),
+        ("out", "building multi-tenant SaaS end to end: code, tests, CI/CD, production"),
+        ("blank", ""),
+        ("cmd", 'grep -c "top 10" hackathons-2026.log'),
+        ("out", "4    # best: 7th of 31,000+ teams at the Meta PyTorch Hackathon"),
         ("blank", ""),
         ("cmd", "cat stack.txt"),
-        ("out", "React · Node.js · Python · PostgreSQL · FastAPI · RAG/LLM apps"),
+        ("out", "TypeScript · Python · React/Next.js · NestJS/FastAPI · PostgreSQL · LLMs & RAG"),
         ("blank", ""),
-        ("cmd", "uptime"),
-        ("out", "shipping production systems since Jan 2026 — fully unattended"),
+        ("cmd", "./hire-me --status"),
+        ("out", "open to full-time, freelance & contract work · replies within 24h"),
     ]
 
     height = BODY_TOP + len(lines) * LINE_H + 30
