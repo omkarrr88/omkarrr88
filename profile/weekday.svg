@@ -44,9 +44,9 @@
 </rect>
 <text x="238.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#565f89" text-anchor="middle">F</text>
 <text x="238.0" y="52.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#ff9e64" text-anchor="middle">479</text>
-<rect class="bar" style="animation-delay: 400ms" x="267.0" y="79.07098121085595" width="38" height="85.92901878914405" rx="3" fill="#7aa2f7">
-  <animate attributeName="height" from="0" to="85.92901878914405" dur="0.7s" begin="0.40s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="79.07098121085595" dur="0.7s" begin="0.40s" fill="freeze"/>
+<rect class="bar" style="animation-delay: 400ms" x="267.0" y="88.71607515657621" width="38" height="76.28392484342379" rx="3" fill="#7aa2f7">
+  <animate attributeName="height" from="0" to="76.28392484342379" dur="0.7s" begin="0.40s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="88.71607515657621" dur="0.7s" begin="0.40s" fill="freeze"/>
 </rect>
 <text x="286.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#565f89" text-anchor="middle">S</text>
 <rect class="bar" style="animation-delay: 480ms" x="315.0" y="118.74739039665971" width="38" height="46.25260960334029" rx="3" fill="#7aa2f7">
