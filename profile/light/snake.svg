@@ -16,7 +16,7 @@
   <rect id="cell-0" x="71.0" y="25.0" width="12" height="12" rx="2.5" fill="#e6e9ee" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.970;1.000" values="0.15;0.15;1"/>
   </rect>
-  <rect id="cell-1" x="71.0" y="40.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-1" x="71.0" y="40.0" width="12" height="12" rx="2.5" fill="#e6e9ee" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.003;0.970;1.000" values="1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-2" x="71.0" y="55.0" width="12" height="12" rx="2.5" fill="#e6e9ee" stroke="#d0d7de" stroke-width="0.5">
@@ -235,7 +235,7 @@
   <rect id="cell-73" x="221.0" y="70.0" width="12" height="12" rx="2.5" fill="#587539" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.191;0.201;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-74" x="221.0" y="85.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-74" x="221.0" y="85.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.193;0.203;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-75" x="221.0" y="100.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
@@ -280,7 +280,7 @@
   <rect id="cell-88" x="251.0" y="85.0" width="12" height="12" rx="2.5" fill="#b5c1ab" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.232;0.242;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-89" x="251.0" y="100.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-89" x="251.0" y="100.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.235;0.245;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-90" x="251.0" y="115.0" width="12" height="12" rx="2.5" fill="#b5c1ab" stroke="#d0d7de" stroke-width="0.5">
@@ -466,7 +466,7 @@
   <rect id="cell-150" x="386.0" y="70.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.402;0.412;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-151" x="386.0" y="85.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-151" x="386.0" y="85.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.399;0.409;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-152" x="386.0" y="100.0" width="12" height="12" rx="2.5" fill="#e6e9ee" stroke="#d0d7de" stroke-width="0.5">
@@ -556,7 +556,7 @@
   <rect id="cell-180" x="446.0" y="100.0" width="12" height="12" rx="2.5" fill="#587539" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.474;0.484;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-181" x="446.0" y="115.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-181" x="446.0" y="115.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.471;0.481;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-182" x="461.0" y="25.0" width="12" height="12" rx="2.5" fill="#e6e9ee" stroke="#d0d7de" stroke-width="0.5">
@@ -691,7 +691,7 @@
   <rect id="cell-225" x="551.0" y="40.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.608;0.618;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-226" x="551.0" y="55.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-226" x="551.0" y="55.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.611;0.621;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-227" x="551.0" y="70.0" width="12" height="12" rx="2.5" fill="#b5c1ab" stroke="#d0d7de" stroke-width="0.5">
@@ -751,7 +751,7 @@
   <rect id="cell-245" x="596.0" y="25.0" width="12" height="12" rx="2.5" fill="#587539" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.680;0.690;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-246" x="596.0" y="40.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-246" x="596.0" y="40.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.677;0.687;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-247" x="596.0" y="55.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
@@ -781,7 +781,7 @@
   <rect id="cell-255" x="611.0" y="70.0" width="12" height="12" rx="2.5" fill="#b5c1ab" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.691;0.701;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-256" x="611.0" y="85.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-256" x="611.0" y="85.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.693;0.703;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-257" x="611.0" y="100.0" width="12" height="12" rx="2.5" fill="#e6e9ee" stroke="#d0d7de" stroke-width="0.5">
@@ -823,7 +823,7 @@
   <rect id="cell-269" x="641.0" y="70.0" width="12" height="12" rx="2.5" fill="#587539" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.729;0.739;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-270" x="641.0" y="85.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-270" x="641.0" y="85.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.732;0.742;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-271" x="641.0" y="100.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
@@ -865,7 +865,7 @@
   <rect id="cell-283" x="671.0" y="70.0" width="12" height="12" rx="2.5" fill="#b5c1ab" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.767;0.777;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
-  <rect id="cell-284" x="671.0" y="85.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
+  <rect id="cell-284" x="671.0" y="85.0" width="12" height="12" rx="2.5" fill="#96a785" stroke="#d0d7de" stroke-width="0.5">
     <animate attributeName="opacity" dur="26s" repeatCount="indefinite" keyTimes="0.000;0.770;0.780;0.970;1.000" values="1;1;0.15;0.15;1"/>
   </rect>
   <rect id="cell-285" x="671.0" y="100.0" width="12" height="12" rx="2.5" fill="#778e5f" stroke="#d0d7de" stroke-width="0.5">
@@ -1149,5 +1149,5 @@
     </animateMotion>
   </g>
 </g>
-<text x="460" y="145" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">52 weeks · 3,387 contributions</text>
+<text x="460" y="145" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">52 weeks · 3,381 contributions</text>
 </svg>
