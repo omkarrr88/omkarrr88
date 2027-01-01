@@ -18,24 +18,24 @@
 <path d="M19 3h-1V1h-2v2H8V1H6v2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V8h14v11z" fill="#3d59a1" transform="translate(22,18)" width="24" height="24"/>
 <text x="54" y="30" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" fill="#3d59a1">Weekly Rhythm</text>
 </g>
-<rect class="bar" style="animation-delay: 0ms" x="27.0" y="101.43006263048017" width="38" height="63.569937369519835" rx="3" fill="#3d59a1">
-  <animate attributeName="height" from="0" to="63.569937369519835" dur="0.7s" begin="0.00s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="101.43006263048017" dur="0.7s" begin="0.00s" fill="freeze"/>
+<rect class="bar" style="animation-delay: 0ms" x="27.0" y="97.48337028824834" width="38" height="67.51662971175166" rx="3" fill="#3d59a1">
+  <animate attributeName="height" from="0" to="67.51662971175166" dur="0.7s" begin="0.00s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="97.48337028824834" dur="0.7s" begin="0.00s" fill="freeze"/>
 </rect>
 <text x="46.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">M</text>
-<rect class="bar" style="animation-delay: 80ms" x="75.0" y="111.07515657620041" width="38" height="53.92484342379958" rx="3" fill="#3d59a1">
-  <animate attributeName="height" from="0" to="53.92484342379958" dur="0.7s" begin="0.08s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="111.07515657620041" dur="0.7s" begin="0.08s" fill="freeze"/>
+<rect class="bar" style="animation-delay: 80ms" x="75.0" y="107.72727272727273" width="38" height="57.272727272727266" rx="3" fill="#3d59a1">
+  <animate attributeName="height" from="0" to="57.272727272727266" dur="0.7s" begin="0.08s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="107.72727272727273" dur="0.7s" begin="0.08s" fill="freeze"/>
 </rect>
 <text x="94.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">T</text>
-<rect class="bar" style="animation-delay: 160ms" x="123.0" y="95.07306889352819" width="38" height="69.92693110647181" rx="3" fill="#3d59a1">
-  <animate attributeName="height" from="0" to="69.92693110647181" dur="0.7s" begin="0.16s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="95.07306889352819" dur="0.7s" begin="0.16s" fill="freeze"/>
+<rect class="bar" style="animation-delay: 160ms" x="123.0" y="90.73170731707317" width="38" height="74.26829268292683" rx="3" fill="#3d59a1">
+  <animate attributeName="height" from="0" to="74.26829268292683" dur="0.7s" begin="0.16s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="90.73170731707317" dur="0.7s" begin="0.16s" fill="freeze"/>
 </rect>
 <text x="142.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">W</text>
-<rect class="bar" style="animation-delay: 240ms" x="171.0" y="99.67640918580375" width="38" height="65.32359081419625" rx="3" fill="#3d59a1">
-  <animate attributeName="height" from="0" to="65.32359081419625" dur="0.7s" begin="0.24s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="99.67640918580375" dur="0.7s" begin="0.24s" fill="freeze"/>
+<rect class="bar" style="animation-delay: 240ms" x="171.0" y="95.62084257206209" width="38" height="69.37915742793791" rx="3" fill="#3d59a1">
+  <animate attributeName="height" from="0" to="69.37915742793791" dur="0.7s" begin="0.24s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="95.62084257206209" dur="0.7s" begin="0.24s" fill="freeze"/>
 </rect>
 <text x="190.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">T</text>
 <rect class="bar" style="animation-delay: 320ms" x="219.0" y="60.0" width="38" height="105.0" rx="3" fill="#b15c00">
@@ -43,15 +43,15 @@
   <animate attributeName="y" from="165.0" to="60.0" dur="0.7s" begin="0.32s" fill="freeze"/>
 </rect>
 <text x="238.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">F</text>
-<text x="238.0" y="52.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#b15c00" text-anchor="middle">479</text>
-<rect class="bar" style="animation-delay: 400ms" x="267.0" y="88.71607515657621" width="38" height="76.28392484342379" rx="3" fill="#3d59a1">
-  <animate attributeName="height" from="0" to="76.28392484342379" dur="0.7s" begin="0.40s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="88.71607515657621" dur="0.7s" begin="0.40s" fill="freeze"/>
+<text x="238.0" y="52.0" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" font-weight="600" fill="#b15c00" text-anchor="middle">451</text>
+<rect class="bar" style="animation-delay: 400ms" x="267.0" y="83.98004434589801" width="38" height="81.01995565410199" rx="3" fill="#3d59a1">
+  <animate attributeName="height" from="0" to="81.01995565410199" dur="0.7s" begin="0.40s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="83.98004434589801" dur="0.7s" begin="0.40s" fill="freeze"/>
 </rect>
 <text x="286.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">S</text>
-<rect class="bar" style="animation-delay: 480ms" x="315.0" y="121.37787056367432" width="38" height="43.62212943632568" rx="3" fill="#3d59a1">
-  <animate attributeName="height" from="0" to="43.62212943632568" dur="0.7s" begin="0.48s" fill="freeze"/>
-  <animate attributeName="y" from="165.0" to="121.37787056367432" dur="0.7s" begin="0.48s" fill="freeze"/>
+<rect class="bar" style="animation-delay: 480ms" x="315.0" y="118.66962305986696" width="38" height="46.330376940133036" rx="3" fill="#3d59a1">
+  <animate attributeName="height" from="0" to="46.330376940133036" dur="0.7s" begin="0.48s" fill="freeze"/>
+  <animate attributeName="y" from="165.0" to="118.66962305986696" dur="0.7s" begin="0.48s" fill="freeze"/>
 </rect>
 <text x="334.0" y="185" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781" text-anchor="middle">S</text>
 <text x="22" y="200" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="11" fill="#6e7781">Most active: </text>
